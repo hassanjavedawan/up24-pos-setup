@@ -30,8 +30,8 @@ The pictures show a made-up shop (Al-Madina General Store) with made-up sales.
 ### The bill
 
 A 58 mm or 80 mm thermal bill can be laid out in different ways (Settings > Receipt printer > Bill layout, with a preview).
-The bill printed right after a sale also shows what the customer handed over and the change, and a small
-"Powered by Up24 Sale System" line at the bottom (it can be switched off).
+Every bill shows what the customer handed over and the change, also when it is printed again later from Sales (from version 0.0.16),
+and a small "Powered by Up24 Sale System" line at the bottom (it can be switched off). From version 0.0.17 it can also carry a barcode of its number.
 
 | | |
 | --- | --- |
@@ -39,6 +39,22 @@ The bill printed right after a sale also shows what the customer handed over and
 | **Standard**: an item on two lines; Received and Change under Paid | **Compact**: an item on one line, less paper |
 | ![Table bill with real lines and a bigger total](docs/screenshots/receipt-3-table.png) | ![Urdu bill, drawn as a picture](docs/screenshots/receipt-4-urdu.png) |
 | **Table**: real lines (printed as a picture), a bigger total if you want | **Urdu**: the bill in Urdu, printed as a picture |
+
+## New in 0.0.17
+
+- **A question before a bill is saved.** Save (or Enter) first shows the total, the cash received and the change; Enter saves, Esc goes back. On by default, switch it off in Settings.
+- **Mobile shops: IMEI.** Mark a product as a phone and the bill asks for the 15-digit IMEI of each piece. It is printed under the item, an IMEI already sold is refused, and Sales finds a bill by 6 or more of its digits. (Settings > Features, off until you switch it on.)
+- **A name on the bill without making a customer.** Type a name and phone for a walk-in buyer; no khata is made. (Settings > Features, off until you switch it on.) The customer's name can also be left off the printed bill.
+- **A barcode of the bill number.** Scan it on the Sales screen and that bill opens, whatever day it is from. (Settings > Receipt printer > Bill layout, off until you switch it on.)
+
+| | |
+| --- | --- |
+| ![Billing a phone: the IMEI under the item, a name and phone for the buyer](docs/screenshots/10-billing-imei.png) | ![The window that asks before a bill is saved](docs/screenshots/11-confirm.png) |
+| **IMEI and buyer's name** on the bill being made | **Before saving**: total, cash received, change |
+| ![The receipt with the IMEI and the barcode of the bill number](docs/screenshots/12-print-barcode.png) | ![A bill opened by scanning its barcode on the Sales screen](docs/screenshots/13-sales-scan.png) |
+| **Receipt**: IMEI, warranty, barcode | **Scan it on Sales** and the bill opens |
+
+A cloud shop should update all of its computers: sync waits until each one is on the same version as the server.
 
 ## Download
 
@@ -73,6 +89,9 @@ Needs Windows 10 or 11 (64-bit).
   or print. Receipt paper: 58 mm, 80 mm, A4 page or A5 page. Choose the printer from the list of printers Windows knows (USB
   and paired Bluetooth ones included), receipt printer or a normal page printer.
 - Filter the sales list by cash, digital and udhaar
+- A window asks before a bill is saved, with the cash received and the change (can be switched off)
+- Mobile phones: IMEI for each piece, on the bill and searchable; a buyer's name and phone without making a customer
+- A barcode of the bill number on the receipt; scan it on Sales to open the bill
 
 **Khata (udhaar)**
 - Customer accounts, payments received, full history
