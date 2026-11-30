@@ -40,6 +40,15 @@ and a small "Powered by Up24 Sale System" line at the bottom (it can be switched
 | ![Table bill with real lines and a bigger total](docs/screenshots/receipt-3-table.png) | ![Urdu bill, drawn as a picture](docs/screenshots/receipt-4-urdu.png) |
 | **Table**: real lines (printed as a picture), a bigger total if you want | **Urdu**: the bill in Urdu, printed as a picture |
 
+## New in 0.0.18
+
+**Printing labels** (Products > Print labels) is easier:
+- Search a product by name or barcode, and choose how many labels of each.
+- One label is shown large, with its name, barcode and price, next to the first sheet.
+- The name and the price print bigger on the bigger labels.
+
+![Print labels: a search, the list of products, one label shown large and the first sheet](docs/screenshots/14-labels.png)
+
 ## New in 0.0.17
 
 - **A question before a bill is saved.** Save (or Enter) first shows the total, the cash received and the change; Enter saves, Esc goes back. On by default, switch it off in Settings.
@@ -110,7 +119,7 @@ Needs Windows 10 or 11 (64-bit).
   first; expired stock is never sold without the owner)
 - Variants: sizes and colors for clothes and shoes, or a list of kinds of one article (flavors, brands), each with its own cost, price, stock and barcode
 - Scan goods in from suppliers; scan and count stock
-- Print barcode labels on A4 sheets for loose items
+- Print barcode labels with the name and the price on A4 sheets (65, 40 or 24 to a sheet), with a search and a preview
 - Import products from Excel
 
 **Money and reports**
