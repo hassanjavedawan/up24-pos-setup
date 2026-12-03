@@ -40,6 +40,88 @@ and a small "Powered by Up24 Sale System" line at the bottom (it can be switched
 | ![Table bill with real lines and a bigger total](docs/screenshots/receipt-3-table.png) | ![Urdu bill, drawn as a picture](docs/screenshots/receipt-4-urdu.png) |
 | **Table**: real lines (printed as a picture), a bigger total if you want | **Urdu**: the bill in Urdu, printed as a picture |
 
+## New in 0.0.22
+
+**Bills**
+- **The new balance big on an udhaar bill**, the total normal; its size is a slider (100% = as before).
+
+**Khata and collections**
+- **Area** for each customer. **Reports > Collections**: the customers of an area who owe, a printed **collection sheet**
+  (a slip with an empty box for each amount, or an A4 page), and the money received on the round **saved at once**.
+
+**Reports**
+- New tabs: **Collections** (each area's sales, payments and udhaar by age), **Money** (udhaar paid back by day and user,
+  **profit and loss by month**), **Stock** (what the goods are worth at cost and at sale price).
+
+**Salesmen and van sales** (Settings > Features > Salesmen and routes, off until switched on)
+- **Salesmen** with a commission, the **days each area is visited**, today's route on Home, the salesman on a bill,
+  and a **Salesmen report** (sales, returns, collected, commission).
+- **Order booking**: Save as order in Billing; Sales > Orders makes the bill and shows what to pack.
+- **Van trips**: load a salesman's van (from his open orders too) and print the load sheet; his bills go on the trip;
+  in the evening write what came back and the cash handed in: what was sold, what is short, the cash difference.
+
+Cloud shops: **update the server first** (migrations 044 to 047).
+
+## New in 0.0.21
+
+**Sales**
+- **Edit a bill of today** (owner): "Edit bill" in Sales opens it in Billing; change a rate, a quantity or an item and Save.
+  The old bill is cancelled and a new one made in its place, in one go, with the stock and the customer's khata put right.
+  Not a bill of an earlier day, nor one with a return. Sales shows the link: "Edited → #5" and "Edit of #4".
+
+## New in 0.0.20
+
+**Bills**
+- **Printed as a picture, in bold**: darker and clearer on a thermal printer. Standard, Compact, Columns, Khata and Checklist
+  have a new look; a plain text bill is still a switch away (Settings > Receipt printer > Bill layout).
+- **Sliders** for the size of the shop name, the customer name and all the text of the bill.
+- **"Walk-in"** on a bill without a customer; a line under the shop name ("Wholesale & Retail"); a footer of several lines;
+  the unit with the quantity ("2 kg", "3 pcs").
+- **COPY** on a bill printed again from Sales, and the customer's balance on a cash bill, ticked in the print window.
+- **Less blank paper**: how many lines are fed before the cut (the printer library fed 8).
+
+**Billing**
+- **Preview bill (F5)**: print, send on WhatsApp or save as a PDF before the sale, marked PREVIEW, for a customer who asks
+  for a price. Nothing is saved, and the bill stays on the screen.
+
+| | |
+| --- | --- |
+| ![Standard bill as a picture: a line under the shop name, units with the quantities, a footer of two lines](docs/screenshots/receipt-5-standard.png) | ![Columns bill: item, qty, rate and amount in columns](docs/screenshots/receipt-6-columns.png) |
+| **Standard**: a line under the name, "1.5 kg", a footer of two lines | **Columns**: item, qty, rate and amount, without the table's lines |
+| ![Khata bill: the customer's previous balance, the udhaar of this bill and the new balance](docs/screenshots/receipt-7-khata.png) | ![Checklist bill: a box before every item, to tick with a pen](docs/screenshots/receipt-8-checklist.png) |
+| **Khata**: previous balance, + udhaar, new balance | **Checklist**: a box to tick before every item |
+| ![A preview of the bill before the sale, marked PREVIEW, with no payment](docs/screenshots/receipt-9-preview.png) | ![A bill printed again, marked COPY, with the customer's balance](docs/screenshots/receipt-10-copy.png) |
+| **Preview bill** (F5): before the sale, nothing saved | **Printed again**: COPY, and the customer's balance |
+
+## New in 0.0.19
+
+**Stock**
+- **No bill for more than the stock.** A bill that would take more than is in stock is stopped before it is saved, and says what is
+  short ("Haldi has 1900 g"); all lines of a product count together (a kg line and a gram line). On for every shop; a shop that sells
+  before it enters its goods can switch it off in Settings > Features.
+- **A check before saving.** A price of more than Rs 10 for one gram or ml, or more than Rs 50,000 on one line, is asked about first:
+  usually a packet's price entered against a gram.
+- **Delete a product that was sold.** Its stock must be 0. It is gone from every list, its old bills stay as they were, and it can be
+  brought back from Products > More > Deleted products.
+
+**Products and Excel**
+- **Export products to Excel**, in the same columns as the import file, so the file can be edited and imported again.
+- **Excel import rounds prices** with more than 2 decimals to the paisa (785.55559 becomes 785.56) and says on which rows.
+
+**Bills**
+- **The size of the shop name**: normal, large or extra large (Settings > Receipt printer > Bill layout).
+- **Seven more layouts**: Columns (item, qty, rate and amount in columns), Khata (the customer's account under an udhaar bill),
+  Checklist (a box to tick before each item), and as pictures Modern (the name on a black band, the total in a black box), Elegant,
+  Table with tick boxes and Bold table.
+- **WhatsApp**: sending a bill also copies its picture; press Ctrl+V in the chat to add it.
+
+| | |
+| --- | --- |
+| ![Modern bill: the shop name on a black band, the total in a black box](docs/screenshots/receipt-11-modern.png) | ![Elegant bill: a classic font, thin lines, the total between double lines](docs/screenshots/receipt-12-elegant.png) |
+| **Modern**: the name on a black band, the total in a box | **Elegant**: a classic font and thin lines |
+
+A cloud shop should update all of its computers: sync waits until each one is on the same version as the server.
+
 ## New in 0.0.18
 
 **Printing labels** (Products > Print labels) is easier:
@@ -101,12 +183,15 @@ Needs Windows 10 or 11 (64-bit).
 - A window asks before a bill is saved, with the cash received and the change (can be switched off)
 - Mobile phones: IMEI for each piece, on the bill and searchable; a buyer's name and phone without making a customer
 - A barcode of the bill number on the receipt; scan it on Sales to open the bill
+- Preview a bill before the sale (F5), for a customer who asks for a price; edit a bill of today (the owner): it is cancelled and made again
+- Bills printed as a picture in bold, with sliders for the size of the names, the text and an udhaar bill's new balance
 
 **Khata (udhaar)**
 - Customer accounts, payments received, full history
 - Udhaar reminders sent on WhatsApp
 - A payment cycle for each customer (7, 15, 30 or your own number of days): Home lists who is due today, with a button to send the reminder
 - A wrong payment or old register line can be corrected or cancelled by the owner (it stays in the ledger, marked cancelled); old register lines start on today and the time now
+- An area for each customer: a collection sheet for a round of an area, and the money received on the round saved at once
 
 **Stock**
 - A short product form: the main fields first; barcode, category, rack, expiry, variants, medicine, supplier, warranty and picture open with a switch
@@ -130,6 +215,13 @@ Needs Windows 10 or 11 (64-bit).
 - Daily, monthly and profit reports, export to Excel, daily summary on WhatsApp
 - Charts without extra software: today's sale against yesterday and the last 7 days, how it was paid (cash, digital, udhaar), the busy hours of the day, profit for each day, what to order again (how many days it will last), and what has stopped selling and the money tied up in it
 - Khata shows how old each udhaar is (up to 30 days, 31 to 60, 61 to 90, over 90)
+- Reports by area (sales, payments, udhaar by age), udhaar paid back by day and user, profit and loss by month, and what the stock is worth
+
+**Salesmen and van sales** (for wholesalers, switched on in Settings > Features)
+- Salesmen with a commission, the days each area is visited and today's route on Home
+- Order booking: a customer's order kept without moving stock, made into a bill with one click
+- Van trips: a load sheet in the morning; in the evening what was sold, what came back, what is short and the cash
+- A report for each salesman: sales, returns, collected and commission
 
 **Easy to start**
 - A tour of the screens for a new shop (again from Settings > About), and a "What is new" window after every update
