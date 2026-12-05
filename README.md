@@ -40,6 +40,19 @@ and a small "Powered by Up24 Sale System" line at the bottom (it can be switched
 | ![Table bill with real lines and a bigger total](docs/screenshots/receipt-3-table.png) | ![Urdu bill, drawn as a picture](docs/screenshots/receipt-4-urdu.png) |
 | **Table**: real lines (printed as a picture), a bigger total if you want | **Urdu**: the bill in Urdu, printed as a picture |
 
+## New in 0.0.23
+
+**Van trips**
+- The load list shows each item's **rate and value**, and what the whole load is worth; the load sheet prints the rate too.
+- **Load at a rate**: Retail, Wholesale or any of the shop's rates, kept with the trip (an item with no price in that rate stays at retail).
+- **Closing a trip**: what came back is written; what is left is taken as **sold for cash** (changed when something is short), and
+  closing makes **one cash bill** for it, so the stock, the sales and the cash expected are right even when no bill was made on the round.
+
+**The owner's phone app (0.0.23)**: today's route, the vans out (loaded, sold, cash), the areas with their udhaar by age,
+the open orders and the salesmen's commission; and a "New in this version" card after an update.
+
+Cloud shops: **update the server first** (migration 048).
+
 ## New in 0.0.22
 
 **Bills**
@@ -220,7 +233,7 @@ Needs Windows 10 or 11 (64-bit).
 **Salesmen and van sales** (for wholesalers, switched on in Settings > Features)
 - Salesmen with a commission, the days each area is visited and today's route on Home
 - Order booking: a customer's order kept without moving stock, made into a bill with one click
-- Van trips: a load sheet in the morning; in the evening what was sold, what came back, what is short and the cash
+- Van trips: a load sheet with the rates in the morning (at retail, wholesale or another rate); in the evening what was sold, what came back, what is short and the cash, and goods sold without a bill made into one cash bill
 - A report for each salesman: sales, returns, collected and commission
 
 **Easy to start**
@@ -276,6 +289,7 @@ The app is for Android (an APK that the developer hands out; there is no store).
 - Bills in full, udhaar with how old each is, suppliers and what the shop owes them
 - Stock: what is low, what to order, what has stopped selling, what is about to expire; a product's prices and how it sold
 - Scan a barcode with the camera, and count the stock of a product (asks for the PIN again; the main PC gets the count like any other)
+- For wholesalers with salesmen: today's route, the vans out (loaded, sold, the cash expected), the areas with their udhaar by age and a WhatsApp reminder, the open orders, and the salesmen's sales and commission
 - More than one shop on one phone, a copy of what was last read (so it opens with no signal), an evening notice with the day's sales, a PIN lock, light or dark, English or Urdu
 - The phone is told of a new version by the server and installs it over the old one
 
